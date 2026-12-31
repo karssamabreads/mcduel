@@ -1,0 +1,104 @@
+{
+  "duel.draw": {
+    "sounds": [
+      "mcduel:duel/draw"
+    ]
+  },
+  "duel.set": {
+    "sounds": [
+      "mcduel:duel/set"
+    ]
+  },
+  "duel.tap": {
+    "sounds": [
+      "mcduel:duel/tap"
+    ]
+  },
+  "duel.summon": {
+    "sounds": [
+      "mcduel:duel/summon"
+    ]
+  },
+  "duel.tribute": {"sounds": ["mcduel:duel/tribute"]},
+  "duel.ritual": {"sounds": ["mcduel:duel/ritual"]},
+  "duel.flip": {
+    "sounds": [
+      "mcduel:duel/flip"
+    ]
+  },
+  "duel.special": {
+    "sounds": [
+      "mcduel:duel/special"
+    ]
+  },
+  "duel.chain": {
+    "sounds": [
+      "mcduel:duel/chain"
+    ]
+  },
+  "duel.resolve": {
+    "sounds": [
+      "mcduel:duel/resolve"
+    ]
+  },
+  "duel.negate": {
+    "sounds": [
+      "mcduel:duel/negate"
+    ]
+  },
+  "duel.attack": {
+    "sounds": [
+      "mcduel:duel/attack"
+    ]
+  },
+  "duel.damage": {
+    "sounds": [
+      "mcduel:duel/damage"
+    ]
+  },
+  "duel.recover": {
+    "sounds": [
+      "mcduel:duel/recover"
+    ]
+  },
+  "duel.phase": {
+    "sounds": [
+      "mcduel:duel/phase"
+    ]
+  },
+  "duel.win": {
+    "sounds": [
+      "mcduel:duel/win"
+    ]
+  },
+  "duel.lose": {
+    "sounds": [
+      "mcduel:duel/lose"
+    ]
+  },
+  "duel.fusion": {
+    "sounds": [
+      "mcduel:duel/fusion"
+    ]
+  },
+  "duel.synchro": {
+    "sounds": [
+      "mcduel:duel/synchro"
+    ]
+  },
+  "duel.xyz": {
+    "sounds": [
+      "mcduel:duel/xyz"
+    ]
+  },
+  "duel.link": {
+    "sounds": [
+      "mcduel:duel/link"
+    ]
+  },
+  "duel.pendulum": {
+    "sounds": [
+      "mcduel:duel/pendulum"
+    ]
+  }
+}

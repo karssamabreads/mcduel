@@ -1,0 +1,43 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.143'
+}
+// Internal rebuild suffixes are not part of the release shown in the mods list.
+version = mod_version.replaceFirst(/-r\d+$/, '')
+group = mod_group_id
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = project.neo_version
+    runs { client { client() }; server { server(); programArgument '--nogui' } }
+    mods { "${mod_id}" { sourceSet(sourceSets.main) } }
+}
+repositories {
+    maven { url = 'https://maven.theillusivec4.top/' }
+}
+// Compile against Curios, but never bundle or require it at runtime.
+dependencies {
+    compileOnly 'top.theillusivec4.curios:curios-neoforge:9.6.1+1.21.1'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+// Verify both tables against a disposable host profile; test classes stay out of the mod jar.
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+tasks.register('verifyCardRules', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+    mainClass = 'com.mcduel.card.RuleFileCheck'
+}
+tasks.register('verifyLinkVfx', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+    mainClass = 'com.mcduel.client.vfx.LinkCheck'
+}
+tasks.named('check') { dependsOn 'verifyCardRules', 'verifyLinkVfx' }
+processResources {
+    def props = [minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
+                 neo_version: neo_version, loader_version_range: loader_version_range,
+                 mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: project.version]
+    inputs.properties props
+    filteringCharset = 'UTF-8'
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+}

@@ -1,0 +1,11 @@
+build/
+.gradle/
+run/
+logs/
+*.class
+*.log
+.idea/
+.vscode/
+out/
+# 内嵌运行时包含第三方二进制/素材，不随源码仓库分发。
+src/main/resources/assets/mcduel/runtime/*.zip

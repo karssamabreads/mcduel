@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" I ", "YCL", "III"],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "Y": { "item": "minecraft:amethyst_shard" },
+    "C": { "item": "minecraft:compass" },
+    "L": { "item": "minecraft:leather" }
+  },
+  "result": { "id": "mcduel:v6_duel_disk", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "size": 1,
+  "order": 125,
+  "icon": "mcduel:item/duel_disk",
+  "validators": ["curios:tag"],
+  "add_cosmetic": false,
+  "render_toggle": false
+}

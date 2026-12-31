@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" I ", "WCL", "III"],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "W": { "item": "minecraft:white_dye" },
+    "C": { "item": "minecraft:compass" },
+    "L": { "item": "minecraft:leather" }
+  },
+  "result": { "id": "mcduel:dm_duel_disk", "count": 1 }
+}

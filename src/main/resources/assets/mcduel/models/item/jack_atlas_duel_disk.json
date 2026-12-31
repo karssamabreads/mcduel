@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:builtin/entity",
+  "textures": { "particle": "mcduel:item/jack_atlas_duel_disk" }
+}

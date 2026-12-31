@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" I ", "RCL", "III"],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:red_dye" },
+    "C": { "item": "minecraft:compass" },
+    "L": { "item": "minecraft:leather" }
+  },
+  "result": { "id": "mcduel:red_duel_disk", "count": 1 }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:builtin/entity",
+  "textures": { "particle": "mcduel:item/duel_disk" },
+  "display": {
+    "thirdperson_righthand": { "rotation": [90, 84, -86], "translation": [-12.25, -1.75, 1.22], "scale": [1, 0.99, 1] },
+    "thirdperson_lefthand": { "rotation": [0, 90, 0], "translation": [-0.01, -0.06, 1.2] },
+    "firstperson_righthand": { "rotation": [119, -9, -27], "translation": [-10.35, 4.49, 4.22], "scale": [0.63, 0.63, 0.63] },
+    "firstperson_lefthand": { "rotation": [12, 147, -14], "translation": [0.97, -0.01, -0.2], "scale": [0.63, 0.63, 0.63] },
+    "ground": { "translation": [2.33, 2, 0], "scale": [0.55, 0.55, 0.55] },
+    "gui": { "rotation": [15, 163, 0], "translation": [-2.59, 2.27, 0], "scale": [0.78, 0.78, 0.78] },
+    "fixed": { "rotation": [0, -180, 0], "translation": [-3.22, 1.77, 0], "scale": [0.81, 0.81, 0.81] }
+  }
+}
